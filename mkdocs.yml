@@ -29,6 +29,9 @@ theme:
     - search.highlight
     - content.action.edit
 
+validation:
+  anchors: warn
+
 plugins:
   - search:
       lang: ru
@@ -47,3 +50,6 @@ markdown_extensions:
   - md_in_html
   - toc:
       permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower

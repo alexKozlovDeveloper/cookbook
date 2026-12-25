@@ -19,7 +19,7 @@
 - Меню строится из папок автоматически, `nav` в mkdocs.yml не задавать.
 
 ## Проверка
-`mkdocs build --strict` должен проходить (битые ссылки = ошибка). Локально:
+`mkdocs build --strict` должен проходить (битые ссылки и якоря = ошибка; якоря кириллицей: `#наборы-специй`). Локально:
 `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/mkdocs build --strict`
 или через Docker (на этой машине нет pip/venv):
 `docker run --rm -u $(id -u):$(id -g) -v "$PWD":/docs squidfunk/mkdocs-material build --strict`
